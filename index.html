@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alianza de Eficiencia — Un equipo senior para transformar tus operaciones</title>
+  <meta name="description" content="Un colectivo de 5–7 profesionales senior (compras, datos y cadena de suministro) que ofrece paquetes cerrados con métricas claras para pymes y medianas empresas." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--brand:#6D28D9;--brand-2:#22C55E}
+    body{font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol", "Noto Color Emoji", sans-serif;}
+    /* Fallback elegante si alguna imagen externa no carga */
+    .fallback-gradient{
+      background-image: radial-gradient(1200px 600px at 10% -10%, rgba(109,40,217,.35), transparent),
+                        radial-gradient(1200px 600px at 90% 110%, rgba(34,197,94,.35), transparent);
+    }
+    /* NOTA IMPORTANTE sobre la imagen local:
+       Copia el archivo "IMG-20250529-TEXTO.JPG" en la MISMA carpeta que este .html.
+       Luego este <img> usará src="IMG-20250529-TEXTO.JPG" correctamente.
+       Si lo dejas con la ruta C:\... no se verá en la web. */
+  </style>
+</head>
+
+<body class="bg-slate-950 text-slate-100 selection:bg-violet-400/50 selection:text-white">
+
+  <!-- =======================  CONFIGURACIÓN DEL FORMULARIO (pon aquí tu endpoint)  ======================= -->
+  <script>
+    // Reemplaza esta URL cuando tengas tu endpoint real.
+    // Ejemplo: const FORM_ENDPOINT = "https://tu-dominio.com/api/contacto";
+    const FORM_ENDPOINT = "https://example.com/api/contacto"; // <--- CAMBIA ESTO CUANDO LO TENGAS
+    const CONTACT_EMAIL = "olga.vallez@commercelink.es";
+  </script>
+
+  <!-- =======================  NAV  ======================= -->
+  <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-slate-950/50 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <span class="h-9 w-9 rounded-xl bg-gradient-to-br from-violet-600 to-emerald-500 grid place-content-center font-extrabold">AE</span>
+        <div>
+          <p class="text-sm leading-4 text-slate-300">Alianza de Eficiencia</p>
+          <p class="text-xs text-slate-400">Compras • Datos • Cadena de Suministro</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#como-funciona" class="hover:text-white text-slate-300">Cómo funciona</a>
+        <a href="#paquetes" class="hover:text-white text-slate-300">Paquetes</a>
+        <a href="#equipo" class="hover:text-white text-slate-300">Equipo</a>
+        <a href="#faq" class="hover:text-white text-slate-300">FAQ</a>
+        <a href="#contacto" class="px-4 py-2 rounded-lg bg-violet-600 hover:bg-violet-500 text-white font-medium shadow-lg shadow-violet-600/20">Habla con nosotros</a>
+      </nav>
+      <a href="#contacto" class="md:hidden inline-flex items-center px-3 py-2 rounded-lg bg-violet-600 hover:bg-violet-500 text-white text-sm">Contacto</a>
+    </div>
+  </header>
+
+  <!-- =======================  HERO  ======================= -->
+  <section class="relative isolate overflow-hidden">
+    <!-- Fondo con imágenes proporcionadas + gradientes de fallback -->
+    <div class="absolute inset-0 -z-10">
+      <!-- Capa 1: textura desde Freepik (puede no cargar si no es URL directa de imagen) -->
+      <div class="absolute inset-0 opacity-35 mix-blend-screen bg-cover bg-center"
+           style="background-image:url('https://www.freepik.es/foto-gratis/inteligencia-artificial-consciente-si-misma-vuelve-viva-saludando-profesionales-ti_237237194.htm#fromView=search&page=1&position=4&uuid=4bf34c5f-9dd1-4e20-88f5-ce0bb9b4ccfa&query=ia');"></div>
+      <!-- Capa 2 -->
+      <div class="absolute inset-0 opacity-30 bg-cover bg-center"
+           style="background-image:url('https://www.freepik.es/vector-gratis/malla-colorida-vector-abstracto-fondo-oscuro-tarjeta-estilo-futurista-fondo-elegante-presentaciones-negocios-esfera-puntual-danada-estetica-caos_22421018.htm#fromView=search&page=1&position=12&uuid=4bf34c5f-9dd1-4e20-88f5-ce0bb9b4ccfa&query=ia');"></div>
+      <!-- Capa 3 -->
+      <div class="absolute inset-0 opacity-25 bg-cover bg-center"
+           style="background-image:url('https://www.freepik.es/foto-gratis/fondo-energia-nuclear-ia-innovacion-futura-tecnologia-disruptiva_17850501.htm#fromView=search&page=1&position=38&uuid=4bf34c5f-9dd1-4e20-88f5-ce0bb9b4ccfa&query=ia');"></div>
+      <!-- Fallback de color si las anteriores no aparecen -->
+      <div class="absolute inset-0 fallback-gradient"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-slate-950/10 via-slate-950/60 to-slate-950"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-emerald-400/90 bg-emerald-400/10 px-3 py-1 rounded-full ring-1 ring-emerald-400/20">Solución para profesionales senior</p>
+          <h1 class="mt-4 text-4xl sm:text-5xl font-extrabold leading-tight">
+            Un equipo senior, <span class="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-emerald-400">5–7 especialistas</span>,
+            paquetes cerrados y métricas claras.
+          </h1>
+          <p class="mt-5 text-lg text-slate-300">
+            Nos asociamos para ofrecer resultados rápidos en compras, datos y cadena de suministro. Reduces costes, mejoras servicio y te dejamos herramientas simples para continuar.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="#contacto" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-violet-600 hover:bg-violet-500 text-white font-semibold shadow-lg shadow-violet-600/25">
+              Solicitar una llamada
+            </a>
+            <a href="#como-funciona" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white/5 hover:bg-white/10 text-slate-100 ring-1 ring-white/10">
+              Ver cómo funciona
+            </a>
+          </div>
+
+          <!-- imagen local (ver nota en <style>) -->
+          <figure class="mt-10">
+            <img src="IMG-20250529-TEXTO.JPG" alt="Collage/imagen local del colectivo" class="w-full max-w-md rounded-2xl border border-white/10 shadow-2xl shadow-black/40">
+            <figcaption class="text-xs text-slate-400 mt-2">Imagen local (coloca el archivo junto a este .html).</figcaption>
+          </figure>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -inset-6 blur-3xl opacity-40 bg-gradient-to-br from-violet-600/40 to-emerald-500/40 rounded-3xl"></div>
+          <div class="relative bg-white/5 ring-1 ring-white/10 rounded-3xl p-6 md:p-8 backdrop-blur">
+            <h3 class="text-xl font-bold">¿Qué entregamos en 6 semanas?</h3>
+            <ul class="mt-4 space-y-3 text-slate-300">
+              <li class="flex gap-3"><span class="text-emerald-400">•</span>Diagnóstico ligero con 2–3 oportunidades claras.</li>
+              <li class="flex gap-3"><span class="text-emerald-400">•</span>Una mejora prioritaria implantada (inventario, compras o almacén).</li>
+              <li class="flex gap-3"><span class="text-emerald-400">•</span>Panel de seguimiento sencillo y formación del equipo.</li>
+              <li class="flex gap-3"><span class="text-emerald-400">•</span>Métricas antes/después y plan de continuidad 90 días.</li>
+            </ul>
+            <div class="mt-6">
+              <a href="#paquetes" class="inline-flex px-5 py-3 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-semibold">Ver paquetes</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================  CÓMO FUNCIONA  ======================= -->
+  <section id="como-funciona" class="py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-extrabold">Cómo trabajamos</h2>
+      <p class="mt-3 text-slate-300 max-w-2xl">Un flujo claro para reducir riesgo y ganar velocidad. Ideal para pymes que buscan resultados visibles en semanas, no en meses.</p>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-white/5 ring-1 ring-white/10">
+          <p class="text-sm text-slate-400">Paso 1</p>
+          <h3 class="font-bold mt-1">Reunión y datos básicos</h3>
+          <p class="mt-2 text-slate-300">Entendemos tu operación y acordamos 2–3 métricas. Solicitud de datos mínima (hojas de cálculo o exportaciones).</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/5 ring-1 ring-white/10">
+          <p class="text-sm text-slate-400">Paso 2</p>
+          <h3 class="font-bold mt-1">Implantación prioritaria</h3>
+          <p class="mt-2 text-slate-300">Ejecutamos una mejora con impacto (reaprovisionamiento, compras o layout de almacén). Documentación y checklists incluidos.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/5 ring-1 ring-white/10">
+          <p class="text-sm text-slate-400">Paso 3</p>
+          <h3 class="font-bold mt-1">Panel y formación</h3>
+          <p class="mt-2 text-slate-300">Te dejamos un panel simple de seguimiento y formamos a tu equipo. Cierre con “antes/después” y pasos siguientes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================  PAQUETES  ======================= -->
+  <section id="paquetes" class="py-20 lg:py-24 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-extrabold">Paquetes cerrados</h2>
+      <p class="mt-3 text-slate-300 max-w-2xl">Alcance claro, tiempos cortos y métricas pactadas. Puedes empezar con uno y ampliar después.</p>
+
+      <div class="mt-10 grid lg:grid-cols-3 gap-6">
+        <article class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 flex flex-col">
+          <h3 class="font-bold text-xl">Inventario en orden (6 semanas)</h3>
+          <p class="mt-2 text-slate-300 flex-1">Limpieza de datos, reglas de reaprovisionamiento y panel de roturas/días de inventario.</p>
+          <ul class="mt-3 text-sm text-slate-300 space-y-1">
+            <li>• 1 taller de arranque</li>
+            <li>• Implantación prioritaria</li>
+            <li>• Panel y formación</li>
+          </ul>
+        </article>
+
+        <article class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 flex flex-col">
+          <h3 class="font-bold text-xl">Compras con ahorro visible (6 semanas)</h3>
+          <p class="mt-2 text-slate-300 flex-1">Categorías objetivo, comparativas y plan de negociación. Parte del pago puede ligarse al ahorro.</p>
+          <ul class="mt-3 text-sm text-slate-300 space-y-1">
+            <li>• 2 categorías foco</li>
+            <li>• Cuadro de mando</li>
+            <li>• Ronda rápida de propuestas</li>
+          </ul>
+        </article>
+
+        <article class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 flex flex-col">
+          <h3 class="font-bold text-xl">Almacén ágil (6 semanas)</h3>
+          <p class="mt-2 text-slate-300 flex-1">Mejoras de layout y preparación de pedidos. Indicadores: tiempos, errores y servicio.</p>
+          <ul class="mt-3 text-sm text-slate-300 space-y-1">
+            <li>• Diagnóstico in situ o virtual</li>
+            <li>• Estándares simples</li>
+            <li>• Seguimiento 90 días</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================  EQUIPO  ======================= -->
+  <section id="equipo" class="py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-extrabold">Un equipo pequeño que ya trabaja coordinado</h2>
+      <p class="mt-3 text-slate-300 max-w-2xl">5–7 profesionales senior en compras, datos y operaciones. Estrategia + manos a la obra.</p>
+
+      <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-white/5 ring-1 ring-white/10">
+          <p class="text-sm text-slate-400">Compras</p>
+          <h3 class="font-bold">Ahorro y contratos claros</h3>
+          <p class="mt-2 text-slate-300">Análisis de categorías, negociación y condiciones medibles. Transferimos plantillas para que sigas.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/5 ring-1 ring-white/10">
+          <p class="text-sm text-slate-400">Datos</p>
+          <h3 class="font-bold">Paneles sencillos y útiles</h3>
+          <p class="mt-2 text-slate-300">Panel “lo justo” para decidir: stock, servicio, compras. Preferimos hojas de cálculo + guías claras.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white/5 ring-1 ring-white/10">
+          <p class="text-sm text-slate-400">Cadena de suministro</p>
+          <h3 class="font-bold">Flujo estable y menos errores</h3>
+          <p class="mt-2 text-slate-300">Reaprovisionamiento, layout y estándares. Indicadores antes/después para ver el cambio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================  TESTIMONIOS (placeholder listos)  ======================= -->
+  <section class="py-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-8">
+        <h3 class="text-2xl font-bold">Resultados que se notan en semanas</h3>
+        <p class="mt-2 text-slate-300">Añade aquí testimonios reales tras los primeros pilotos.</p>
+        <div class="mt-6 grid sm:grid-cols-2 gap-6">
+          <blockquote class="bg-white/5 ring-1 ring-white/10 p-5 rounded-2xl text-slate-300">
+            “Bajamos roturas y días de inventario en un mes. El panel nos ayudó a decidir sin perder tiempo.”
+            <footer class="mt-3 text-sm text-slate-400">— Responsable de Operaciones, PYME retail</footer>
+          </blockquote>
+          <blockquote class="bg-white/5 ring-1 ring-white/10 p-5 rounded-2xl text-slate-300">
+            “Entraron con un alcance claro y nos dejaron las herramientas y guías para seguir sin dependencia.”
+            <footer class="mt-3 text-sm text-slate-400">— Dirección General, fabricante industrial</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================  FAQ  ======================= -->
+  <section id="faq" class="py-20 lg:py-24 bg-slate-900/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-extrabold">Preguntas frecuentes</h2>
+      <div class="mt-8 grid md:grid-cols-2 gap-6">
+        <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+          <h3 class="font-semibold">¿Qué necesito para empezar?</h3>
+          <p class="mt-2 text-slate-300">Un interlocutor claro, datos básicos (exportables) y decisión rápida sobre 2–3 métricas.</p>
+        </div>
+        <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+          <h3 class="font-semibold">¿Se puede ligar el pago a resultados?</h3>
+          <p class="mt-2 text-slate-300">Sí, una parte puede condicionarse a mejoras en indicadores pactados.</p>
+        </div>
+        <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+          <h3 class="font-semibold">¿Trabajáis 100% remotos?</h3>
+          <p class="mt-2 text-slate-300">Podemos hacerlo híbrido: remoto + visitas puntuales según el paquete seleccionado.</p>
+        </div>
+        <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+          <h3 class="font-semibold">¿Con qué herramientas trabajáis?</h3>
+          <p class="mt-2 text-slate-300">Priorizamos herramientas accesibles (hojas de cálculo y tableros sencillos); si ya tienes un sistema, nos adaptamos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================  CONTACTO (FORMULARIO)  ======================= -->
+  <section id="contacto" class="py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-3xl font-extrabold">Hablemos</h2>
+          <p class="mt-3 text-slate-300">Cuéntanos tu caso y te proponemos un paquete simple con métricas claras. También puedes escribir a <a class="underline decoration-emerald-400/60 decoration-2 underline-offset-2 hover:text-white" href="mailto:olga.vallez@commercelink.es">olga.vallez@commercelink.es</a>.</p>
+
+          <ul class="mt-6 space-y-2 text-slate-300">
+            <li>• Respuesta en 1–2 días hábiles</li>
+            <li>• Llamada de 30 minutos sin coste</li>
+            <li>• Propuesta breve con métricas y calendario</li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="bg-white/5 ring-1 ring-white/10 rounded-2xl p-6 md:p-8 space-y-5">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm text-slate-300 mb-1" for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" required class="w-full rounded-lg bg-slate-900/60 border border-white/10 px-3 py-2 text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-violet-500" placeholder="Tu nombre" />
+            </div>
+            <div>
+              <label class="block text-sm text-slate-300 mb-1" for="empresa">Empresa (opcional)</label>
+              <input id="empresa" name="empresa" type="text" class="w-full rounded-lg bg-slate-900/60 border border-white/10 px-3 py-2 text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-violet-500" placeholder="Nombre de la empresa" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm text-slate-300 mb-1" for="email">Email</label>
+              <input id="email" name="email" type="email" required class="w-full rounded-lg bg-slate-900/60 border border-white/10 px-3 py-2 text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-violet-500" placeholder="tu@email.com" />
+            </div>
+            <div>
+              <label class="block text-sm text-slate-300 mb-1" for="telefono">Teléfono (opcional)</label>
+              <input id="telefono" name="telefono" type="tel" class="w-full rounded-lg bg-slate-900/60 border border-white/10 px-3 py-2 text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-violet-500" placeholder="+34 600 000 000" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm text-slate-300 mb-1" for="seleccion">¿Qué paquete te interesa?</label>
+            <select id="seleccion" name="paquete" class="w-full rounded-lg bg-slate-900/60 border border-white/10 px-3 py-2 text-slate-100 focus:outline-none focus:ring-2 focus:ring-violet-500">
+              <option value="Inventario">Inventario en orden (6 semanas)</option>
+              <option value="Compras">Compras con ahorro visible (6 semanas)</option>
+              <option value="Almacen">Almacén ágil (6 semanas)</option>
+              <option value="A medida">A medida / No lo sé todavía</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-sm text-slate-300 mb-1" for="mensaje">Cuéntanos tu caso</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required class="w-full rounded-lg bg-slate-900/60 border border-white/10 px-3 py-2 text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-violet-500" placeholder="Situación actual, objetivos y plazos deseados"></textarea>
+          </div>
+
+          <!-- honeypot anti-spam -->
+          <div class="hidden">
+            <label>Deja este campo vacío</label>
+            <input type="text" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <div class="flex items-start gap-3">
+            <input id="consent" name="consent" type="checkbox" required class="mt-1 h-4 w-4 rounded border-white/20 text-violet-600 focus:ring-violet-600 bg-slate-900/60">
+            <label for="consent" class="text-sm text-slate-300">Acepto que me contactéis sobre mi solicitud. No compartiremos tus datos con terceros.</label>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <button type="submit" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-semibold">Enviar solicitud</button>
+            <span id="formStatus" class="text-sm text-slate-400"></span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================  FOOTER  ======================= -->
+  <footer class="pb-10 pt-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <p class="font-semibold">Alianza de Eficiencia</p>
+          <p class="text-sm text-slate-400">© <span id="year"></span> Todos los derechos reservados.</p>
+        </div>
+        <div class="text-sm text-slate-400">
+          Contacto: <a href="mailto:olga.vallez@commercelink.es" class="underline decoration-emerald-400/60 decoration-2 underline-offset-2 hover:text-white">olga.vallez@commercelink.es</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =======================  JS: envío del formulario  ======================= -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const form = document.getElementById("contactForm");
+    const statusEl = document.getElementById("formStatus");
+
+    async function postJSON(url, payload){
+      try{
+        const res = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        return { ok: res.ok, status: res.status, data: await res.text() };
+      }catch(err){
+        return { ok: false, status: 0, data: String(err) };
+      }
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      statusEl.textContent = "Enviando...";
+      statusEl.className = "text-sm text-slate-300";
+
+      // honeypot
+      const hp = form.querySelector('input[name="website"]');
+      if(hp && hp.value.trim() !== ""){
+        statusEl.textContent = "Detectado spam.";
+        statusEl.className = "text-sm text-red-400";
+        return;
+      }
+
+      const payload = {
+        nombre: form.nombre.value.trim(),
+        empresa: form.empresa.value.trim(),
+        email: form.email.value.trim(),
+        telefono: form.telefono.value.trim(),
+        paquete: form.paquete.value,
+        mensaje: form.mensaje.value.trim(),
+        consentimiento: form.consent.checked,
+        origen: "Landing Alianza de Eficiencia"
+      };
+
+      // Enviar al endpoint configurado
+      const resp = await postJSON(FORM_ENDPOINT, payload);
+
+      if(resp.ok){
+        statusEl.textContent = "Gracias. Te hemos enviado un correo de confirmación.";
+        statusEl.className = "text-sm text-emerald-400";
+        form.reset();
+      }else{
+        statusEl.textContent = "No se pudo enviar. Puedes escribirnos a " + CONTACT_EMAIL;
+        statusEl.className = "text-sm text-amber-400";
+      }
+    });
+  </script>
+</body>
+</html>
